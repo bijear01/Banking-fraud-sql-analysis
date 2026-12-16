@@ -40,6 +40,10 @@ Raw transaction logs were ingested into a staging table (`raw_transactions_impor
 | **Failed PIN Attempts** | Jumps from **3.76%** (0 fails) to **19.99%** (3+ fails + international) | Failed login/PIN attempts combined with cross-border spend increase fraud likelihood by **>5x**. |
 | **Spending Anomalies** | **3,936** fraud cases exceeded **3x** normal spend | Anomalous fraud averaged **~£1,350** vs. customers' normal **~£310** baseline. |
 
+
+### Sample Query & Output (Behavioural Risk Analysis)
+![Failed PIN Attempts SQL Query and Results](failed_pin_analysis.png)
+
 ---
 
 ## 💡 Actionable Recommendations for Risk Teams
